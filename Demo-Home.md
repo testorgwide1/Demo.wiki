@@ -1,7 +1,7 @@
 **applem34**'s demo code for:
 
-* [Angular](https://github.com/testorgwide1/Demo/projects/1)
+* [Angular.js](https://github.com/testorgwide1/Demo/projects/1)
 
-* [C# in Unity3D](https://github.com/testorgwide1/Demo/projects/2)
+* [C# for Android/Hololens in Unity3D](https://github.com/testorgwide1/Demo/projects/2)
 
 ![applem34 Profile](https://avatars0.githubusercontent.com/u/34924985?s=400&u=fd9c6025b7bf44f41564d6406abc27ab61584a78&v=4)
