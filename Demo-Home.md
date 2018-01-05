@@ -1,6 +1,6 @@
 **applem34**'s demo code for:
 
-* [Angular.js](https://github.com/testorgwide1/Demo/projects/1)
+* [Angular.js](https://github.com/testorgwide1/Demo/tree/applem34AngularjsDemo)
 
 * [C# for Android/Hololens in Unity3D](https://github.com/testorgwide1/Demo/projects/2)
 
