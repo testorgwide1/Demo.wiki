@@ -2,6 +2,9 @@
 
 * [Angular.js](https://github.com/testorgwide1/Demo/tree/applem34AngularjsDemo)
      * [Dashboard](https://github.com/testorgwide1/Demo/blob/master/screenshots/DemoDashboard.PNG) 
+     * [DemoHeroDetail](https://github.com/testorgwide1/Demo/blob/master/screenshots/DemoHeroDetail.PNG)
+     * [DemoHeroDetail2Way](https://github.com/testorgwide1/Demo/blob/master/screenshots/DemoHeroDetail2Way.PNG)
+     * [DemoHeroesMenu](https://github.com/testorgwide1/Demo/blob/master/screenshots/DemoHeroesMenu.PNG)
 
 * [C# for Android/Hololens in Unity3D](https://github.com/testorgwide1/Demo/projects/2)
 
